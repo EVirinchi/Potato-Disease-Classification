@@ -28,7 +28,7 @@ Frontend: HTML, CSS, JavaScript
 
 1. Clone repo & install dependencies
 
-git clone https://github.com/soumilgo/potato-disease-classification
+git clone (https://github.com/KunalNath04/-Potato-Disease-Classification)
 cd potato-disease-classification
 
 
